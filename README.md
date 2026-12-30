@@ -6,7 +6,7 @@ An MQTT 3.1, 3.1.1, and 5 client for Java 25 and newer. One session owns the soc
 
 The library is built with [Jenesis](https://jenesis.build/).
 
-[中文](README_ZH.md) · [Design](DESIGN.en.md) · [0.1.x](legacy/README.md) · [Site](https://rururunu.github.io/MQTT-Macchiatto-Docs/index.html)
+[中文](README_ZH.md) · [Design](DESIGN.en.md) · [MIT License](LICENSE) · [0.1.x](legacy/README.md) · [Site](https://rururunu.github.io/MQTT-Macchiatto-Docs/index.html)
 
 ## Install
 

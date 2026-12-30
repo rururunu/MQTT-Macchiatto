@@ -6,7 +6,7 @@
 
 这个库用 [Jenesis](https://jenesis.build/) 构建。
 
-[English](README.md) · [设计](DESIGN.md) · [0.1.x](legacy/README_ZH.md) · [旧版网站](https://rururunu.github.io/MQTT-Macchiatto-Docs/legacy/index.html)
+[English](README.md) · [设计](DESIGN.md) · [MIT 许可证](LICENSE) · [0.1.x](legacy/README_ZH.md) · [旧版网站](https://rururunu.github.io/MQTT-Macchiatto-Docs/legacy/index.html)
 
 ## 安装
 
