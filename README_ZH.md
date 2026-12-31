@@ -55,6 +55,12 @@ try (MqttSession session = MqttSession.connect(
 
 进程还要继续跑、不需要完成信号时，用 `emit`。载荷数组在写出之前不要改。`emit` 没有 Future，`close()` 也不会等它。
 
+## 示例项目
+
+[Macchiatto Desktop](https://github.com/rururunu/Macchiatto) 是基于 MQTT Macchiatto 开发的桌面 MQTT 客户端。你可以在不同标签页连接多个 Broker，也可以对比同一主题下相邻两条 JSON 消息的差异。
+
+查看 [`Broker.java`](https://github.com/rururunu/Macchiatto/blob/master/src/main/java/app/macchiatto/Broker.java)，了解应用如何建立 `MqttSession`、订阅主题和发布消息。
+
 ## 接入 Spring Boot
 
 没有 Spring 起步依赖。Spring Boot 3.5 及以上里，声明一个会话 Bean，随上下文关闭。`MqttPut`、`MqttPush` 和 `mto-mqtt` 是 0.1.x 的封装，不是这个客户端。一条连接一个会话。

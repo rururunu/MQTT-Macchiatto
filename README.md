@@ -55,6 +55,12 @@ A username, a will, or several endpoints go on `MqttConfig.builder`. Write the e
 
 For a process that stays up and does not need a completion signal, use `emit`. Do not mutate the payload array until the write has gone out. `emit` has no future, and `close()` does not wait for it.
 
+## Example project
+
+[Macchiatto Desktop](https://github.com/rururunu/Macchiatto) is a desktop MQTT client built with MQTT Macchiatto. It lets you connect to multiple brokers in separate tabs and compare consecutive JSON messages on the same topic.
+
+See [`Broker.java`](https://github.com/rururunu/Macchiatto/blob/master/src/main/java/app/macchiatto/Broker.java) for how the app opens an `MqttSession`, subscribes to topics, and publishes messages.
+
 ## Spring Boot
 
 There is no Spring starter. On Spring Boot 3.5 or newer, declare one session bean and close it with the context. `MqttPut`, `MqttPush`, and `mto-mqtt` are the 0.1.x wrapper, not this client. One session is one connection.
